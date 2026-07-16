@@ -129,8 +129,69 @@ window.APP_CONFIG = {
       { value: "dinero", label: "💰 Dinero & Trabajo" },
       { value: "amor",   label: "💕 Amor & Relaciones" },
       { value: "salud",  label: "💚 Salud & Energía" }
-    ]
+    ],
+
+    // 기능 3: 별자리(서양 조디악) 선택 UI
+    zodiacLabel: "Selecciona tu Signo Zodiacal 🌙",
+    zodiacPlaceholder: "Elige tu signo para resultados más personalizados",
+    zodiacOptions: [
+      { value: 0,  label: "♈ Aries — El Guerrero" },
+      { value: 1,  label: "♉ Tauro — El Persistente" },
+      { value: 2,  label: "♊ Géminis — El Curioso" },
+      { value: 3,  label: "♋ Cáncer — El Protector" },
+      { value: 4,  label: "♌ Leo — El Orgulloso" },
+      { value: 5,  label: "♍ Virgo — El Perfeccionista" },
+      { value: 6,  label: "♎ Libra — El Equilibrado" },
+      { value: 7,  label: "♏ Escorpio — El Intenso" },
+      { value: 8,  label: "♐ Sagitario — El Aventurero" },
+      { value: 9,  label: "♑ Capricornio — El Ambicioso" },
+      { value: 10, label: "♒ Acuario — El Innovador" },
+      { value: 11, label: "♓ Piscis — El Soñador" }
+    ],
+
+    // 기능 4: 주간 트렌드 배너 UI
+    weeklyTrendLabel: "🔥 Tendencia Azteca de la Semana",
+
+    // 기능 5: 방문자 카운터 UI
+    visitorText: "personas ya consultaron su Carta del Tonalli hoy!",
+    visitorBase: 7500,
+    visitorVariance: 5000,
+
+    // 기능 1: 오늘의 럭키 아이템 패널 제목
+    dailyItemTitle: "🏺 Elementos Sagrados de Hoy"
   },
+
+  // 기능 1: 오늘의 럭키 아이템 — 아스텍 문화 기반
+  dailyLuckyItems: [
+    { emoji: "🌽", name: "Maíz Sagrado", desc: "El maíz es la base de la vida azteca — come tortillas hoy para absorber su energía sagrada 🌽✨" },
+    { emoji: "🪶", name: "Pluma de Quetzal", desc: "Coloca algo verde en tu mochila o bolso — el Quetzal sagrado te guía hacia la prosperidad 🦅" },
+    { emoji: "🌺", name: "Flor de Cempasúchil", desc: "La flor azteca por excelencia trae conexión espiritual — ponla en tu espacio hoy 🌺🌟" },
+    { emoji: "💎", name: "Jade Verde", desc: "El jade era más valioso que el oro para los aztecas — usa algo verde para atraer abundancia 💎" },
+    { emoji: "🪨", name: "Obsidiana Negra", desc: "La piedra del jaguar y Tezcatlipoca — protege de energías negativas con obsidiana hoy ⚫🛡️" },
+    { emoji: "☀️", name: "Ofrenda al Sol", desc: "Sal al sol por al menos 10 minutos antes del mediodía — recarga con la energía de Tonatiuh ☀️" },
+    { emoji: "🌶️", name: "Chile Rojo Sagrado", desc: "El chile en tu comida de hoy activa el fuego interno y la pasión creativa 🌶️🔥" },
+    { emoji: "🍯", name: "Miel de Abeja", desc: "Una cucharada de miel natural en el desayuno — Xochiquetzal te premia con dulzura hoy 🍯" },
+    { emoji: "🌿", name: "Copal Incienso", desc: "El humo del copal limpia el espacio de malas energías — quema un poco al inicio del día 🌿🙏" },
+    { emoji: "🐆", name: "Piel de Jaguar (símbolo)", desc: "Dibuja o visualiza un jaguar hoy — el poder del guerrero ocelotl está en ti 🐆💪" },
+    { emoji: "💧", name: "Agua de Tlaloc", desc: "Bebe 8 vasos de agua pura hoy — el dios de la lluvia te bendice con fluidez total 💧🌊" },
+    { emoji: "🌙", name: "Luna de Metztli", desc: "Mira la luna esta noche y pide un deseo — Metztli escucha más fuerte en este ciclo 🌙✨" }
+  ],
+
+  // 기능 4: 주간 트렌드 — 멕시코 내 K-트렌드 + 아스텍 믹스
+  weeklyKTrends: [
+    { emoji: "🍜", trend: "Buldak Ramen Challenge MX", desc: "México vs Corea: ¿quién aguanta más picante? ¡El reto viral de esta semana! 🔥🇲🇽" },
+    { emoji: "🎵", trend: "K-Pop + Mariachi Remix", desc: "Los mashups de K-Pop con mariachi son lo más viral en TikTok México esta semana 🎺🎵" },
+    { emoji: "💄", trend: "K-Beauty Skincare en CDMX", desc: "Tiendas de skincare coreano abren en Polanco — la tendencia glass skin llegó a México ✨" },
+    { emoji: "🏺", trend: "Aztec Aesthetic + K-Style", desc: "El aesthetic azteca mezclado con K-fashion es la combinación viral del momento 🏺👟" },
+    { emoji: "🧋", trend: "Bubble Tea de Tamarindo", desc: "Fusión mexicana del bubble tea coreano — ¡el sabor tamarindo arrasa en cafeterías! 🧋🌶️" },
+    { emoji: "🎭", trend: "K-Drama con subtítulos MX", desc: "El doblaje al español mexicano de K-dramas está en su punto más alto esta semana 📺" },
+    { emoji: "🌮", trend: "Taco de Kimchi Fusion", desc: "Tacos de kimchi con carnitas — la fusión gastronómica más inesperada y deliciosa 🌮🥬" },
+    { emoji: "🎤", trend: "Stray Kids en español", desc: "Los covers en español de Stray Kids rompen récords en YouTube México 🎤💫" },
+    { emoji: "👗", trend: "Hanbok × Huipil Fashion", desc: "Diseñadores mezclan Hanbok coreano con textiles oaxaqueños — tendencia de moda viral 👗🏺" },
+    { emoji: "🍡", trend: "Tteokbokki estilo México", desc: "Con salsa valentina y limón — la adaptación mexicana del clásico coreano 🌶️🍡" },
+    { emoji: "🌸", trend: "Idol Skincare Review en MX", desc: "Youtubers mexicanas reseñan SPF coreano — sus videos suman millones de vistas 🌞" },
+    { emoji: "🎮", trend: "Webtoon en Español Latino", desc: "Webtoons coreanos en español latino: lectores de México lideran el ranking global 📱" }
+  ],
 
   resultPools: {
 
@@ -458,6 +519,59 @@ function showInterstitialAd(onComplete) {
 }
 
 /**
+ * [날짜 시드 선택기] — 기능 1: 오늘의 럭키 아이템
+ * 오늘 날짜를 seed로 사용해서 배열에서 하나를 일관되게 반환합니다.
+ * 같은 날은 누구나 같은 항목 → 매일 자정마다 자동 갱신 → 재방문 유도
+ */
+function getDailyItem(arr) {
+  var d = new Date();
+  var seed = d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+  return arr[seed % arr.length];
+}
+
+/**
+ * [주간 트렌드 선택기] — 기능 4: 주간 K-트렌드 배너
+ * 이번 주차(ISO week number)를 seed로 매주 자동 교체되는 트렌드를 반환합니다.
+ */
+function getWeeklyTrend(arr) {
+  var d = new Date();
+  var startOfYear = new Date(d.getFullYear(), 0, 1);
+  var week = Math.floor((d - startOfYear) / (7 * 24 * 60 * 60 * 1000));
+  return arr[week % arr.length];
+}
+
+/**
+ * [일일 방문자 카운터] — 기능 5: 사회적 증거 UI
+ * 날짜와 시간(0-23h)을 seed로 결정론적 숫자를 생성합니다.
+ * 시간이 지날수록 숫자가 자연스럽게 증가하는 것처럼 보입니다.
+ * @param {number} base - 기본 방문자 수 (예: 8000)
+ * @param {number} variance - 변동 폭 (예: 5000 → 8000~12999 범위)
+ */
+function getDailyVisitorCount(base, variance) {
+  var d = new Date();
+  var seed = d.getFullYear() * 1000000 + (d.getMonth() + 1) * 10000 + d.getDate() * 100 + d.getHours();
+  var hash = ((seed * 2654435761) >>> 0);
+  var count = base + (hash % variance);
+  return count.toLocaleString();
+}
+
+/**
+ * [별자리 가중 결과 생성기] — 기능 3: 별자리 선택 맞춤형 결과
+ * zodiacIndex(0-11)를 오프셋으로 더해 별자리마다 다른 결과 분포를 만듭니다.
+ * 실제로는 랜덤이지만 유저에게 "나만의 맞춤 결과" 느낌을 줍니다.
+ */
+function generateZodiacResult(config, zodiacIndex) {
+  var result = {};
+  for (var key in config.resultPools) {
+    var pool = config.resultPools[key];
+    var baseIdx = Math.floor(Math.random() * pool.length);
+    var idx = (baseIdx + (zodiacIndex || 0)) % pool.length;
+    result[key] = pool[idx];
+  }
+  return result;
+}
+
+/**
  * [WhatsApp 공유 URL 생성기]
  * 현재 도메인 URL + 국가별 현지어 바이럴 문구를 합쳐
  * WhatsApp 딥링크 URL을 만듭니다.
@@ -593,14 +707,47 @@ function openWhatsAppShare(config, result) {
       // 유저가 처음 진입했을 때 보이는 화면
       // ─────────────────────────────────────────────────────
       function showLanding() {
-        // 인도 스킨만 카테고리 드롭다운을 표시합니다
+        // ── 기능 4: 주간 K-트렌드 배너 ─────────────────────
+        var weeklyTrendHtml = '';
+        if (cfg.weeklyKTrends && cfg.weeklyKTrends.length > 0 && cfg.ui.weeklyTrendLabel) {
+          var trend = getWeeklyTrend(cfg.weeklyKTrends);
+          weeklyTrendHtml = [
+            '<div class="w-full max-w-sm mb-3 rounded-2xl px-4 py-3 flex items-center gap-3 animate-fade-in-up" style="background:rgba(255,255,255,0.22);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)">',
+            '<span class="text-2xl select-none flex-shrink-0">', trend.emoji, '</span>',
+            '<div class="min-w-0">',
+            '<div class="text-white text-xs font-black mb-0.5" style="opacity:0.85">', cfg.ui.weeklyTrendLabel, '</div>',
+            '<div class="text-white font-bold text-sm truncate">', trend.trend, '</div>',
+            '<div class="text-white text-xs" style="opacity:0.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">', trend.desc, '</div>',
+            '</div>',
+            '</div>'
+          ].join('');
+        }
+
+        // ── 기능 3: 별자리 드롭다운 ─────────────────────────
+        var zodiacHtml = '';
+        if (cfg.ui.zodiacOptions && cfg.ui.zodiacOptions.length > 0) {
+          var zodiacOpts = cfg.ui.zodiacOptions.map(function (opt) {
+            return '<option value="' + opt.value + '">' + opt.label + '</option>';
+          }).join('');
+          zodiacHtml = [
+            '<div class="mb-4">',
+            '<label class="block text-xs font-bold mb-2" style="color:var(--accent)">', cfg.ui.zodiacLabel, '</label>',
+            '<select id="zodiac-select" class="w-full p-3 rounded-2xl border text-sm text-gray-700 bg-white focus:outline-none focus:ring-2" style="border-color:var(--card-border);box-shadow:0 2px 8px rgba(0,0,0,0.08);">',
+            '<option value="-1">', cfg.ui.zodiacPlaceholder, '</option>',
+            zodiacOpts,
+            '</select>',
+            '</div>'
+          ].join('');
+        }
+
+        // ── 카테고리 드롭다운 (인도 스킨) ──────────────────
         var selectorHtml = '';
         if (cfg.ui.selectorLabel && cfg.ui.selectorOptions && cfg.ui.selectorOptions.length > 0) {
           var optionsHtml = cfg.ui.selectorOptions.map(function (opt) {
             return '<option value="' + opt.value + '">' + opt.label + '</option>';
           }).join('');
           selectorHtml = [
-            '<div class="mb-5">',
+            '<div class="mb-4">',
             '<label class="block text-xs font-bold mb-2" style="color:var(--accent)">',
             cfg.ui.selectorLabel,
             '</label>',
@@ -611,9 +758,26 @@ function openWhatsAppShare(config, result) {
           ].join('');
         }
 
+        // ── 기능 5: 방문자 카운터 ────────────────────────────
+        var visitorHtml = '';
+        if (cfg.ui.visitorBase !== undefined && cfg.ui.visitorText) {
+          var count = getDailyVisitorCount(cfg.ui.visitorBase, cfg.ui.visitorVariance || 3000);
+          visitorHtml = [
+            '<div class="flex items-center justify-center gap-2 mt-3">',
+            '<span class="text-base select-none">👥</span>',
+            '<span class="text-xs font-bold" style="color:var(--accent)">',
+            count, ' ', cfg.ui.visitorText,
+            '</span>',
+            '</div>'
+          ].join('');
+        }
+
         setApp([
           // 배경 그래디언트
           '<div class="min-h-screen flex flex-col items-center justify-center p-5" style="background:linear-gradient(135deg, var(--grad-from), var(--grad-via), var(--grad-to));">',
+
+          // 기능 4: 주간 K-트렌드 배너 (히어로 위)
+          weeklyTrendHtml,
 
           // 히어로 이모지
           '<div class="text-6xl mb-3 text-center animate-hero select-none" aria-hidden="true">',
@@ -630,20 +794,25 @@ function openWhatsAppShare(config, result) {
           cfg.ui.appSubtitle,
           '</p>',
 
-          // K-뱃지 (인도네시아 스킨만 — 한국 트렌드 신뢰 마케팅)
+          // K-뱃지
           cfg.ui.koreaBadge ? [
-            '<div class="text-center mb-5">',
+            '<div class="text-center mb-4">',
             '<span class="inline-block px-4 py-1.5 rounded-full text-xs font-black" style="background:rgba(255,255,255,0.28);color:white;letter-spacing:0.02em">',
             cfg.ui.koreaBadge,
             '</span>',
             '</div>'
-          ].join('') : '<div class="mb-4"></div>',
+          ].join('') : '<div class="mb-3"></div>',
 
           // 메인 카드
           '<div class="w-full max-w-sm rounded-3xl p-6 shadow-2xl animate-fade-in-up" style="background:var(--card-bg);border:1.5px solid var(--card-border);box-shadow:0 20px 50px var(--shadow-color)">',
+
+          // 카테고리 드롭다운 (인도 스킨)
           selectorHtml,
 
-          // CTA 버튼 (버튼 클릭 = 광고 + 결과 트리거)
+          // 기능 3: 별자리 드롭다운
+          zodiacHtml,
+
+          // CTA 버튼
           '<button id="cta-btn" onclick="window._handleCTAClick()" class="w-full py-4 px-6 rounded-2xl font-black text-lg text-white shadow-lg btn-primary transition-all duration-200 active:scale-95" style="background:var(--btn-primary);box-shadow:0 8px 20px var(--shadow-color)">',
           cfg.ui.ctaButton,
           '</button>',
@@ -652,10 +821,14 @@ function openWhatsAppShare(config, result) {
           '<p class="text-center text-xs mt-3" style="color:var(--accent);opacity:0.7">',
           cfg.ui.ctaSubtext,
           '</p>',
+
+          // 기능 5: 방문자 카운터
+          visitorHtml,
+
           '</div>',
 
           // 푸터
-          '<p class="text-white text-xs mt-8" style="opacity:0.4">© 2024 Global Lucky Vending Machine</p>',
+          '<p class="text-white text-xs mt-8" style="opacity:0.4">© 2025 Global Lucky Vending Machine</p>',
           '</div>'
         ].join(''));
       }
@@ -875,6 +1048,24 @@ function openWhatsAppShare(config, result) {
           // 국가별 결과 카드 내용 (위에서 조립한 HTML)
           resultCardHtml,
 
+          // 기능 1: 오늘의 럭키 아이템 패널 (WhatsApp 버튼 바로 위)
+          (function () {
+            if (!cfg.dailyLuckyItems || !cfg.dailyLuckyItems.length || !cfg.ui.dailyItemTitle) return '';
+            var item = getDailyItem(cfg.dailyLuckyItems);
+            return [
+              '<div class="rounded-2xl p-4 mb-4 text-sm" style="background:linear-gradient(135deg,var(--accent-light),white);border:1.5px solid var(--card-border)">',
+              '<div class="text-xs font-black mb-2" style="color:var(--accent)">', cfg.ui.dailyItemTitle, '</div>',
+              '<div class="flex items-start gap-3">',
+              '<span class="text-3xl flex-shrink-0 select-none">', item.emoji, '</span>',
+              '<div>',
+              '<div class="font-black text-sm mb-1" style="color:var(--accent)">', item.name, '</div>',
+              '<p class="text-xs text-gray-600 leading-relaxed">', item.desc, '</p>',
+              '</div>',
+              '</div>',
+              '</div>'
+            ].join('');
+          })(),
+
           // WhatsApp 공유 버튼 (바이럴 핵심!)
           '<button onclick="window._handleShare()" class="w-full py-4 px-6 rounded-2xl font-black text-base text-white shadow-lg btn-share transition-all duration-200 mt-2" style="background:var(--btn-share, #16a34a);box-shadow:0 8px 20px rgba(22,163,74,0.35)">',
           cfg.ui.shareButton,
@@ -926,10 +1117,15 @@ function openWhatsAppShare(config, result) {
        * 광고 오버레이 → 3초 후 자동으로 결과 화면으로 이동
        */
       window._handleCTAClick = function () {
-        showAdWaiting(); // 대기 화면 표시 (즉시 반응 = UX 퀄리티)
+        // 별자리 선택값 읽기 (기능 3)
+        var zodiacEl = document.getElementById('zodiac-select');
+        var zodiacIndex = zodiacEl ? parseInt(zodiacEl.value, 10) : -1;
+
+        showAdWaiting();
         showInterstitialAd(function () {
-          // 광고 완료 or 3초 폴백 후 실행
-          var result = generateRandomResult(cfg);
+          var result = (zodiacIndex >= 0)
+            ? generateZodiacResult(cfg, zodiacIndex)
+            : generateRandomResult(cfg);
           currentResult = result;
           showResult(result);
         });
