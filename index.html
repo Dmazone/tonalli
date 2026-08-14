@@ -107,8 +107,9 @@
         document.querySelectorAll('a').forEach(function (a) {
           var cs = getComputedStyle(a);
           if (cs.position === 'fixed' &&
-              parseFloat(cs.width)  > window.innerWidth  * 0.5 &&
-              parseFloat(cs.height) > window.innerHeight * 0.3) {
+              parseFloat(cs.width)  > window.innerWidth  * 0.8 &&
+              parseFloat(cs.height) > window.innerHeight * 0.8 &&
+              parseFloat(cs.top) <= 0) {
             a.style.setProperty('pointer-events', 'none', 'important');
           }
         });
@@ -458,7 +459,7 @@ function showInterstitialAd(onComplete) {
   // ── 3초 폴백 타이머 ──────────────────────────────────────
   // AdBlock 사용자, 광고 네트워크 오류, 느린 네트워크 모두 커버
   // 어떤 상황에서도 유저가 결과 화면으로 반드시 이동하도록 보장
-  const fallbackTimer = setTimeout(fireCallback, 3000);
+  const fallbackTimer = setTimeout(fireCallback, 5000);
 
   // ── 광고 대기 오버레이 DOM 생성 ──────────────────────────
   // 유저에게 "잠깐 기다려 주세요" 피드백을 주는 반투명 풀스크린 레이어
@@ -530,7 +531,7 @@ function showInterstitialAd(onComplete) {
   let spinnerIdx = 0;
 
   const progressInterval = setInterval(function () {
-    progress += 100 / 30; // 100ms 간격 × 30회 = 3000ms
+    progress += 100 / 50; // 100ms 간격 × 50회 = 5000ms
     if (progressEl) progressEl.style.width = Math.min(progress, 100) + '%';
     spinnerIdx = (spinnerIdx + 1) % spinnerFrames.length;
     if (spinnerEl) spinnerEl.textContent = spinnerFrames[spinnerIdx];
@@ -1462,3 +1463,4 @@ if ('serviceWorker' in navigator) {
 </div>
 </body>
 </html>
+
